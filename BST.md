@@ -7,6 +7,19 @@
 
 [维基百科 - 二叉搜索树](https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%85%83%E6%90%9C%E5%B0%8B%E6%A8%B9)
 
+### 前序遍历(preorder tree walk)
+
+定义：在访问BST节点时，访问顺序递归地满足 root→left→right 的顺序。
+
+### 中序遍历(inorder tree walk)
+
+定义：在访问BST节点时，访问顺序递归地满足 left→root→right left→root→right 的顺序。
+
+### 后序遍历(postorder tree walk)
+
+定义：在访问BST节点时，访问顺序递归地满足left→right→root的顺序。
+
+
 ## 算法题：
 
 [897. Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/)
